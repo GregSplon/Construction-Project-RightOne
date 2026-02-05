@@ -1,0 +1,28 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Node / React
+node_modules/
+dist/
+.vite/
+
+# SQLite + local data (we'll decide what to keep later)
+*.db
+*.sqlite
+*.sqlite3
+
+# Caches / outputs
+llm_cache/
+*.log
+.DS_Store
+Thumbs.db
+
+# Big exports / temp data (optional)
+*.csv
+*.xlsx
